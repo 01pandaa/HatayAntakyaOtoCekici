@@ -120,7 +120,7 @@ SERVICES = [
  dict(slug="arac-kurtarma", icon="hook", name="Araç Kurtarma", title="Kaza ve Zor Durum Araç Kurtarma",
   short="Kaza, devrilme, şarampole veya çukura düşme gibi zor kurtarma operasyonlarında profesyonel müdahale.",
   intro="Şarampole yuvarlanan, çamura saplanan, kar ve buzda kayan ya da kaza sonrası yol dışına çıkan araçlar özel ekipman ve deneyim ister. Vinç ve vinçli halat donanımımızla aracınızı ek hasar oluşturmadan kurtarıyoruz.",
-  points=["Şarampol, hendek ve çukurdan araç çıkarma","Çamura, kuma veya kara saplanan araç kurtarma","Kaza sonrası yol temizliği ve aracın güvenli taşınması","Dağ ve köy yollarında (Yayladağı, Hassa, Altınözü) kurtarma","Trafik güvenliği için ikaz ve işaretleme"],
+  points=["Şarampol, hendek ve çukurdan araç çıkarma","Çamura, kuma veya kara saplanan araç kurtarma","Kaza sonrası yol temizliği ve aracın güvenli taşınması","Dağ ve köy yollarında (Yayladağı, Altınözü, Belen) kurtarma","Trafik güvenliği için ikaz ve işaretleme"],
   steps=["Güvenli bir noktaya geçin, gerekirse 112'yi arayın","Bizi arayıp konumu ve aracın durumunu anlatın","Kurtarma ekipmanlı ekibimiz bölgeye gelip operasyonu tamamlasın"]),
  dict(slug="yol-yardim", icon="battery", name="Yol Yardım", title="Yol Yardım: Akü Takviye, Lastik, Yakıt",
   short="Akü takviyesi, lastik değişimi, yakıt ikmali ve küçük arızalarda yerinde müdahale.",
@@ -133,63 +133,38 @@ SERVICES = [
   points=["Galeri ve ekspertiz arası araç taşıma","Klasik, modifiyeli ve alçak araçlar için uygun rampa","Motosiklet taşıma","Randevulu ve zamanında teslim","Taşıma öncesi fotoğraflı teslim tutanağı"],
   steps=["Alış ve teslim adreslerini bildirin","Tarih ve saati birlikte planlayalım","Aracınızı teslim alıp güvenle ulaştıralım"]),
  dict(slug="sehirlerarasi-oto-kurtarma", icon="shield", name="Şehirlerarası Oto Kurtarma", title="Şehirlerarası Oto Kurtarma ve Araç Taşıma",
-  short="Hatay'dan Türkiye'nin her iline sigortalı, güvenli ve zamanında şehirlerarası araç taşıma.",
-  intro="Hatay'dan Adana, Mersin, Gaziantep, Osmaniye, Kahramanmaraş, Ankara, İstanbul ve Türkiye'nin her iline aracınızı taşıyoruz. Uzun yolda arıza yapan araçları da bulunduğu yerden alıp memleketine ulaştırıyoruz.",
+  short="Antakya'dan Türkiye'nin her iline sigortalı, güvenli ve zamanında şehirlerarası araç taşıma.",
+  intro="Antakya'dan Adana, Mersin, Gaziantep, Osmaniye, Kahramanmaraş, Ankara, İstanbul ve Türkiye'nin her iline aracınızı taşıyoruz. Uzun yolda arıza yapan araçları da bulunduğu yerden alıp memleketine ulaştırıyoruz.",
   points=["Türkiye'nin tüm illerine kapıdan kapıya taşıma","Sigortalı ve güvenli uzun yol taşıması","Yolculuk boyunca bilgi ve konum paylaşımı","Uzun yolda arızalanan araçları geri getirme","Mesafeye göre önceden netleşen fiyat"],
   steps=["Çıkış ve varış noktasını bildirin","Fiyat ve tarihi netleştirelim","Aracınız sigortalı olarak yola çıksın, teslimde haber verelim"]),
  dict(slug="7-24-oto-cekici", icon="clock", name="7/24 Oto Çekici", title="7/24 Acil Oto Çekici",
   short="Gece gündüz, hafta sonu ve resmi tatillerde bir telefon kadar yakınınızdayız.",
-  intro="Yolda kalmak saat sormaz. Gece yarısı, bayram sabahı ya da yağmurlu bir pazar günü — Antakya ve tüm Hatay'da 7 gün 24 saat çekici hizmeti veriyoruz. Telefonunuzu her zaman bir yetkili açar.",
+  intro="Yolda kalmak saat sormaz. Gece yarısı, bayram sabahı ya da yağmurlu bir pazar günü — Antakya ve çevresinde 7 gün 24 saat çekici hizmeti veriyoruz. Telefonunuzu her zaman bir yetkili açar.",
   points=["Gece, hafta sonu ve resmi tatillerde kesintisiz hizmet","Telefonu her zaman bir yetkili açar, çağrı merkezi yok","Antakya merkezde ortalama 15-20 dakikada varış","WhatsApp'tan konum göndererek hızlı çağrı","Gece de aynı şeffaf fiyat politikası"],
   steps=["0552 080 34 50'yi arayın","Konumunuzu paylaşın","En yakın çekicimiz hemen yola çıksın"]),
 ]
 
-# Hatay'ın 15 ilçesi (mesafeler Antakya merkeze yaklaşık karayolu mesafesidir)
+# Hizmet bölgeleri: Antakya ve yakın çevresi (mesafeler Antakya merkeze yaklaşık karayolu mesafesidir)
 D = [
  dict(slug="antakya", name="Antakya", km="Merkez", eta="15-20 dk",
   intro="Hatay'ın merkez ilçesi Antakya, ekibimizin ve çekicilerimizin bulunduğu yer. Odabaşı'ndaki merkezimizden çıkan çekicilerimiz şehir içindeki her noktaya hızla ulaşıyor.",
   areas=["Odabaşı","Saraykent","Cumhuriyet","Akevler","Serinyol","Narlıca","Ekinci","Aksaray","Kuzeytepe","Sağlık","Haraparası","Esentepe"],
-  routes=["Antakya–İskenderun yolu (D817)","Antakya–Reyhanlı yolu","Antakya–Samandağ yolu","Şehir içi ana caddeler ve çevre yolu"],
+  routes=["Antakya–Belen yolu (D817)","Antakya–Reyhanlı yolu","Antakya–Samandağ yolu","Şehir içi ana caddeler ve çevre yolu"],
   note="Antakya merkezde aracınız kaldıysa ortalama 15-20 dakikada yanınızdayız. Serinyol, Narlıca ve Ekinci gibi bölgelerde de aynı hızla hizmet veriyoruz."),
  dict(slug="defne", name="Defne", km="~5 km", eta="15-25 dk",
   intro="Antakya'ya komşu Defne ilçesi, Harbiye'den Sümerler'e kadar en sık hizmet verdiğimiz bölgelerden biri.",
   areas=["Harbiye","Sümerler","Armutlu","Elektrik","Dursunlu","Çekmece","Güzelburç","Hatun","Avcılar"],
   routes=["Antakya–Harbiye yolu","Antakya–Samandağ yolu","Defne–Altınözü bağlantısı"],
   note="Harbiye şelaleleri yolunda ya da Defne şehir içinde kaldıysanız merkezimize yakınlığı sayesinde çok kısa sürede ulaşıyoruz."),
- dict(slug="iskenderun", name="İskenderun", km="~58 km", eta="35-50 dk",
-  intro="Hatay'ın liman kenti İskenderun'da şehir içi, sanayi bölgesi ve sahil yolunda oto çekici ve yol yardım hizmeti veriyoruz.",
-  areas=["Sakarya","Numune","Dumlupınar","Modernevler","Denizciler","Karaağaç","Çay","Barbaros","Sanayi Sitesi"],
-  routes=["Antakya–İskenderun yolu (D817) ve Belen geçidi","İskenderun–Arsuz sahil yolu","Adana–İskenderun otoyolu bağlantısı"],
-  note="Belen geçidi ve D817 üzerinde kalan araçlar için hızlı müdahale ediyor, aracınızı İskenderun sanayisine veya istediğiniz servise taşıyoruz."),
- dict(slug="arsuz", name="Arsuz", km="~85 km", eta="45-65 dk",
-  intro="Sahil ilçesi Arsuz'da, özellikle yaz aylarında yoğunlaşan trafikte yolda kalan araçlara çekici ve yol yardım hizmeti sunuyoruz.",
-  areas=["Arsuz merkez","Uluçınar","Gözcüler","Konacık","Madenli","Karaağaç","Kale"],
-  routes=["İskenderun–Arsuz sahil yolu","Arsuz–Samandağ bağlantı yolu"],
-  note="Yazlıkçı ve tatilciler için şehirlerarası taşıma da yapıyoruz; aracınızı Arsuz'dan memleketinize götürebiliriz."),
  dict(slug="belen", name="Belen", km="~40 km", eta="25-40 dk",
-  intro="Antakya ile İskenderun arasındaki Belen, virajlı ve eğimli geçidiyle arıza ve kaza riskinin yüksek olduğu bir güzergâh. Belen'de çekici ve kurtarma hizmeti veriyoruz.",
+  intro="Antakya'nın kuzeyindeki Belen, virajlı ve eğimli geçidiyle arıza ve kaza riskinin yüksek olduğu bir güzergâh. Belen'de çekici ve kurtarma hizmeti veriyoruz.",
   areas=["Belen merkez","Kıcı","Atik","Bakras","Müftüler","Sarımazı","Kömürçukuru"],
   routes=["Belen geçidi (D817)","Belen–Kırıkhan yolu","Bakras yolu"],
   note="Belen yokuşunda motoru hararet yapan, freni ısınan ya da kaza yapan araçlara özellikle hızlı ulaşmaya çalışıyoruz."),
- dict(slug="dortyol", name="Dörtyol", km="~90 km", eta="55-75 dk",
-  intro="Hatay'ın kuzeyindeki Dörtyol'da, otoyol ve şehir içinde kalan araçlara 7/24 oto çekici hizmeti veriyoruz.",
-  areas=["Dörtyol merkez","Kuzuculu","Yeşilköy","Karakese","Özerli","Kuzucu","Altınçağ"],
-  routes=["Adana–İskenderun otoyolu (Dörtyol bağlantısı)","Dörtyol–Osmaniye yolu","Dörtyol–Payas sahil yolu"],
-  note="Otoyolda kaldıysanız emniyet şeridine geçip ikaz üçgeninizi koyun, ardından bizi arayın; konumunuzu WhatsApp'tan gönderebilirsiniz."),
- dict(slug="payas", name="Payas", km="~75 km", eta="45-65 dk",
-  intro="Sanayi ve liman tesisleriyle hareketli Payas'ta binek ve hafif ticari araçlar için çekici ve yol yardım hizmeti sunuyoruz.",
-  areas=["Payas merkez","Yakacık","Kürtül","Ödemiş","Akarca","Karayılan"],
-  routes=["Adana–İskenderun otoyolu","Payas–İskenderun D817","Yakacık yolu"],
-  note="Payas sanayi bölgesindeki işletmeler için düzenli araç taşıma da planlayabiliriz."),
- dict(slug="erzin", name="Erzin", km="~100 km", eta="60-80 dk",
-  intro="Hatay'ın Osmaniye sınırındaki ilçesi Erzin'de yolda kalan araçlar için oto kurtarma ve çekici hizmeti veriyoruz.",
-  areas=["Erzin merkez","Yeşilkent","Başlamış","Turunçlu","Aşağıburnaz","Kuşçular"],
-  routes=["Adana–İskenderun otoyolu (Erzin bağlantısı)","Erzin–Osmaniye yolu","Erzin–Dörtyol yolu"],
-  note="Erzin–Osmaniye hattında arızalanan araçları Hatay'a ya da Osmaniye'ye taşıyabiliyoruz."),
  dict(slug="kirikhan", name="Kırıkhan", km="~50 km", eta="35-50 dk",
   intro="Amik Ovası'nın kuzeyindeki Kırıkhan'da şehir içi, sanayi ve tarım yollarında çekici hizmeti sunuyoruz.",
   areas=["Kırıkhan merkez","Ceylanlı","Kodallı","Torun","Kurtuluş","Alaybeyli","Muratpaşa"],
-  routes=["Antakya–Kırıkhan yolu","Kırıkhan–Hassa–Gaziantep yolu","Kırıkhan–Belen yolu"],
+  routes=["Antakya–Kırıkhan yolu","Kırıkhan–Reyhanlı yolu","Kırıkhan–Belen yolu"],
   note="Kırıkhan üzerinden Gaziantep'e giden yolda kalan araçlara da hizmet veriyor, şehirlerarası taşıma yapabiliyoruz."),
  dict(slug="kumlu", name="Kumlu", km="~40 km", eta="30-45 dk",
   intro="Amik Ovası'nın ortasındaki Kumlu'da tarla ve köy yollarında kalan araçlara da ulaşan çekici hizmeti veriyoruz.",
@@ -201,15 +176,10 @@ D = [
   areas=["Reyhanlı merkez","Cilvegözü","Kuşaklı","Varışlı","Ziyaret","Bükülmez","Döğüştepe"],
   routes=["Antakya–Reyhanlı yolu","Reyhanlı–Cilvegözü yolu","Reyhanlı–Kumlu yolu"],
   note="Sınır kapısı güzergâhında kalan binek ve hafif ticari araçlara da destek veriyoruz."),
- dict(slug="hassa", name="Hassa", km="~85 km", eta="50-70 dk",
-  intro="Amanos Dağları eteğindeki Hassa'da dağ yollarında ve Gaziantep istikametinde kalan araçlara kurtarma hizmeti sunuyoruz.",
-  areas=["Hassa merkez","Aktepe","Akbez","Kuzuculu","Gazelli","Yolbaşı","Bintaş"],
-  routes=["Kırıkhan–Hassa yolu","Hassa–Gaziantep (İslahiye) yolu","Aktepe yolu"],
-  note="Kış aylarında karlı ve buzlu yollarda kayan araçlar için kurtarma ekipmanıyla destek veriyoruz."),
  dict(slug="samandag", name="Samandağ", km="~28 km", eta="25-35 dk",
   intro="Akdeniz kıyısındaki Samandağ'da sahil yolu, Çevlik ve Meydan bölgesinde oto çekici hizmeti veriyoruz.",
   areas=["Samandağ merkez","Çevlik","Meydan","Mağaracık","Tekebaşı","Yaylıca","Sutaşı","Vakıflı"],
-  routes=["Antakya–Samandağ yolu","Samandağ sahil yolu","Samandağ–Arsuz bağlantısı","Samandağ–Yayladağı yolu"],
+  routes=["Antakya–Samandağ yolu","Samandağ sahil yolu","Samandağ–Yayladağı yolu"],
   note="Sahilde kuma saplanan araçlar için de kurtarma hizmeti veriyoruz."),
  dict(slug="yayladagi", name="Yayladağı", km="~50 km", eta="35-55 dk",
   intro="Dağlık ve virajlı yollarıyla bilinen Yayladağı'nda, zor arazide yolda kalan araçlara çekici ve kurtarma hizmeti sunuyoruz.",
@@ -223,8 +193,8 @@ D = [
   note="Merkeze yakınlığı sayesinde Altınözü'ne genellikle yarım saat içinde ulaşıyoruz."),
 ]
 # Serinyol Antakya içindedir; ilçe listesi alfabetik değil, öncelik sırasına göredir.
-LOC = {"defne":("Defne'de","Defne'den"),"belen":("Belen'de","Belen'den"),"payas":("Payas'ta","Payas'tan"),
-       "erzin":("Erzin'de","Erzin'den"),"yayladagi":("Yayladağı'nda","Yayladağı'ndan"),"altinozu":("Altınözü'nde","Altınözü'nden")}
+LOC = {"defne":("Defne'de","Defne'den"),"belen":("Belen'de","Belen'den"),
+      "yayladagi":("Yayladağı'nda","Yayladağı'ndan"),"altinozu":("Altınözü'nde","Altınözü'nden")}
 for d in D:
     d["path"] = f"bolgeler/{d['slug']}-oto-cekici/"
     d["loc"], d["abl"] = LOC.get(d["slug"], (d["name"] + "'da", d["name"] + "'dan"))
@@ -244,7 +214,7 @@ def biz_schema():
       "@type": ["AutoRepair", "LocalBusiness"],
       "@id": C["domain"] + "/#business",
       "name": C["name"],
-      "description": "Antakya ve Hatay genelinde 7/24 oto çekici, araç kurtarma, yol yardım ve araç taşıma hizmeti.",
+      "description": "Antakya ve çevresinde 7/24 oto çekici, araç kurtarma, yol yardım ve araç taşıma hizmeti.",
       "url": C["domain"] + "/",
       "telephone": C["phone_tel"],
       "email": C["email"],
@@ -291,9 +261,9 @@ def header(depth, active):
         else:
             links.append(f'<a href="{rel(depth,p)}"{cur}>{n}</a>')
     return f'''<a class="skip" href="#main">İçeriğe atla</a>
-<div class="topbar"><div class="container"><span class="live"><i></i> Şu an açık<span class="hide-s">&nbsp;· 7/24 hizmetteyiz</span></span><span class="top-price">₺ Uygun Fiyat · En Uygun Çekici</span><span class="hide-s">Antakya merkez &amp; Hatay'ın tüm ilçeleri · <a href="tel:{C["phone_tel"]}">{C["phone_display"]}</a></span></div></div>
+<div class="topbar"><div class="container"><span class="live"><i></i> Şu an açık<span class="hide-s">&nbsp;· 7/24 hizmetteyiz</span></span><span class="top-price">₺ Uygun Fiyat · En Uygun Çekici</span><span class="hide-s">Antakya merkez &amp; çevre ilçeler · <a href="tel:{C["phone_tel"]}">{C["phone_display"]}</a></span></div></div>
 <header class="header"><div class="container">
-<a class="brand" href="{rel(depth,"")}" aria-label="{e(C["name"])} ana sayfa">{LOGO}<span><b>{e(C["name"])}</b><small>7/24 Antakya &amp; Hatay Çekici</small></span></a>
+<a class="brand" href="{rel(depth,"")}" aria-label="{e(C["name"])} ana sayfa">{LOGO}<span><b>{e(C["name"])}</b><small>7/24 Antakya Oto Çekici</small></span></a>
 <nav class="nav" aria-label="Ana menü">{"".join(links)}</nav>
 <div class="head-cta">{call_btn("btn btn-call btn-sm")}{wa_btn("btn btn-wa btn-sm", "WhatsApp")}<button class="menu-btn" aria-label="Menüyü aç" aria-expanded="false">{I["menu"]}</button></div>
 </div></header>'''
@@ -304,8 +274,8 @@ def footer(depth):
     d2 = "".join(f'<li><a href="{rel(depth,d["path"])}">{e(d["name"])} Oto Çekici</a></li>' for d in D[8:])
     return f'''<footer class="footer"><div class="container">
 <div class="cols">
-<div><a class="brand" href="{rel(depth,"")}">{LOGO}<span><b>{e(C["name"])}</b><small>7/24 Antakya &amp; Hatay</small></span></a>
-<p style="margin-top:14px">Antakya ve Hatay genelinde 7/24 güvenilir, hızlı ve profesyonel oto kurtarma, araç çekme ve yol yardım hizmeti.</p>
+<div><a class="brand" href="{rel(depth,"")}">{LOGO}<span><b>{e(C["name"])}</b><small>7/24 Antakya Oto Çekici</small></span></a>
+<p style="margin-top:14px">Antakya ve çevresinde 7/24 güvenilir, hızlı ve profesyonel oto kurtarma, araç çekme ve yol yardım hizmeti.</p>
 <ul style="margin-top:14px"><li><a href="tel:{C["phone_tel"]}">📞 {C["phone_display"]}</a></li><li><a href="{e(wa())}" target="_blank" rel="noopener">💬 WhatsApp</a></li><li><a href="mailto:{C["email"]}">✉ {C["email"]}</a></li><li>📍 {e(C["street"])}, {C["city"]} / {C["region"]}</li></ul></div>
 <div><h4>Hizmetler</h4><ul>{svc}</ul></div>
 <div><h4>Bölgeler</h4><ul>{d1}</ul></div>
@@ -400,17 +370,17 @@ def page_hero(depth, crumbs, h1, lead, extra=""):
 <div class="hero-cta">{call_btn("btn btn-call btn-lg", "Hemen Ara", C["phone_display"])}{wa_btn("btn btn-wa btn-lg", "WhatsApp'tan Yaz", sub="Hızlı mesaj gönder")}{extra}</div>
 </div></section>'''
 
-def price_pill(text="Hatay'ın En Uygun Fiyatlı Oto Çekicisi"):
+def price_pill(text="Antakya'nın En Uygun Fiyatlı Oto Çekicisi"):
     return f'<div class="price-pill"><span class="tl">₺</span><span>{e(text)}</span></div>'
 
 def price_band(depth):
-    items = [("En Uygun Fiyat", "Hatay'da en uygun fiyatlı çekici hizmeti. Bütçenizi yormadan yola dönün."),
+    items = [("En Uygun Fiyat", "Antakya'da en uygun fiyatlı çekici hizmeti. Bütçenizi yormadan yola dönün."),
              ("Sabit Fiyat, Sürpriz Yok", "Fiyat yola çıkmadan telefonda netleşir; sonradan ek ücret çıkmaz."),
              ("Gece de Aynı Uygun Fiyat", "Gece, hafta sonu ve bayramlarda da uygun fiyat politikamız değişmez.")]
     cards = "".join(f'<div class="p-card"><span class="p-ico">₺</span><div><h3>{e(t)}</h3><p>{e(x)}</p></div></div>' for t, x in items)
     return f'''<section class="price-band" id="uygun-fiyat"><div class="container">
 <div class="price-head"><span class="price-tag">UYGUN FİYAT</span><h2>En Uygun Fiyat, <span>En Hızlı Çekici</span></h2>
-<p>Yolda kalmak zaten yeterince can sıkıcı. Hatay'ın her yerinde <strong>uygun fiyatlı</strong>, şeffaf ve güvenilir hizmet.</p></div>
+<p>Yolda kalmak zaten yeterince can sıkıcı. Antakya ve çevresinde <strong>uygun fiyatlı</strong>, şeffaf ve güvenilir hizmet.</p></div>
 <div class="p-grid">{cards}</div>
 <div class="acts">{call_btn("btn btn-call btn-lg", "Hemen Fiyat Al", C["phone_display"])}{wa_btn("btn btn-wa btn-lg", "WhatsApp'tan Fiyat Sor", msg="Merhaba, çekici için fiyat almak istiyorum. Konumum: ", sub="Ücretsiz fiyat bilgisi")}</div>
 </div></section>'''
@@ -441,10 +411,10 @@ def district_grid(depth, exclude=None):
 
 WHY = [
  ("7/24 Açık", "Gece 03:00'te de, pazar sabahı da arayabilirsiniz. Telefonu her zaman bir yetkili açar."),
- ("Hızlı Varış", "Antakya merkez içinde ortalama 15-20 dakika, ilçelerde mesafeye göre 25-80 dakika."),
- ("En Uygun Fiyat", "Hatay'ın en uygun fiyatlı çekici hizmeti. Fiyat yola çıkmadan netleşir, sürpriz ek ücret yok."),
+ ("Hızlı Varış", "Antakya merkez içinde ortalama 15-20 dakika, çevre ilçelerde mesafeye göre 25-55 dakika."),
+ ("En Uygun Fiyat", "Antakya'nın en uygun fiyatlı çekici hizmeti. Fiyat yola çıkmadan netleşir, sürpriz ek ücret yok."),
  ("Profesyonel Ekipman", "Kayar kasalı çekici, vinç ve kurtarma donanımıyla her duruma hazırız."),
- ("Tüm Hatay'da", "Antakya başta olmak üzere 15 ilçenin tamamında ve şehirlerarası güzergâhlarda."),
+ ("Antakya ve Çevresi", "Antakya merkez ile Defne, Belen, Kırıkhan, Reyhanlı, Kumlu, Samandağ, Altınözü ve Yayladağı'nda."),
  ("Sigortalı Taşıma", "Şehirlerarası taşımalarda aracınız sigorta güvencesiyle yolculuk eder."),
 ]
 def why_block():
@@ -452,12 +422,12 @@ def why_block():
 
 FAQ = [
  ("7/24 hizmet veriyor musunuz?", "Evet, haftanın 7 günü 24 saat hizmetinizdeyiz. Gece, hafta sonu ve resmi tatiller dahil her an arayabilirsiniz."),
- ("Hangi bölgelere hizmet veriyorsunuz?", "Antakya merkez başta olmak üzere Hatay'ın 15 ilçesinin tamamına (Antakya, Defne, İskenderun, Arsuz, Belen, Dörtyol, Payas, Erzin, Kırıkhan, Kumlu, Reyhanlı, Hassa, Samandağ, Yayladağı, Altınözü) ve şehirlerarası tüm güzergâhlara hizmet veriyoruz."),
- ("Ortalama varış süreniz nedir?", "Antakya merkez içinde ortalama 15-20 dakika; ilçelerde mesafe, konum ve trafik yoğunluğuna göre 25-80 dakika içinde yanınızdayız."),
- ("Fiyatlarınız uygun mu?", "Evet. Hatay'da en uygun fiyatlı çekici hizmetini sunmayı hedefliyoruz. Fiyatı yola çıkmadan telefonda söylüyoruz; gece ve hafta sonu da aynı uygun fiyat politikası geçerlidir, sürpriz ek ücret yoktur."),
+ ("Hangi bölgelere hizmet veriyorsunuz?", "Antakya merkez başta olmak üzere yakın çevredeki Defne, Belen, Kırıkhan, Reyhanlı, Kumlu, Samandağ, Altınözü ve Yayladağı'na hizmet veriyoruz. Antakya'dan Türkiye'nin her iline şehirlerarası araç taşıma da yapıyoruz."),
+ ("Ortalama varış süreniz nedir?", "Antakya merkez içinde ortalama 15-20 dakika; çevre ilçelerde mesafe, konum ve trafik yoğunluğuna göre 25-55 dakika içinde yanınızdayız."),
+ ("Fiyatlarınız uygun mu?", "Evet. Antakya'da en uygun fiyatlı çekici hizmetini sunmayı hedefliyoruz. Fiyatı yola çıkmadan telefonda söylüyoruz; gece ve hafta sonu da aynı uygun fiyat politikası geçerlidir, sürpriz ek ücret yoktur."),
  ("Fiyat nasıl belirleniyor?", "Fiyat; mesafe, araç tipi ve hizmet türüne göre belirlenir ve yola çıkmadan önce telefonda netleştirilir. Sürpriz ek ücret yoktur."),
  ("Hangi araçları çekiyorsunuz?", "Otomobil, SUV, hafif ticari, panelvan, minibüs ve motosiklet dahil tüm binek araçları çekiyoruz. Ağır vasıta için ön görüşme yapılır."),
- ("Şehirlerarası araç taşıma yapıyor musunuz?", "Evet, Hatay'dan Türkiye'nin tüm illerine güvenli ve sigortalı araç taşıma hizmeti veriyoruz."),
+ ("Şehirlerarası araç taşıma yapıyor musunuz?", "Evet, Antakya'dan Türkiye'nin tüm illerine güvenli ve sigortalı araç taşıma hizmeti veriyoruz."),
  ("Konumumu nasıl gönderebilirim?", "Sitedeki \"Konumumu WhatsApp ile Gönder\" butonuna dokunun; telefonunuz konum izni isteyecek ve konumunuz hazır mesajla WhatsApp'a aktarılacak. Dilerseniz WhatsApp'tan canlı konum da paylaşabilirsiniz."),
  ("Ödeme nasıl yapılıyor?", "Nakit, banka havalesi/EFT ve mobil ödeme yöntemleriyle ödeme yapabilirsiniz."),
 ]
@@ -478,13 +448,13 @@ def aside(depth, current_service=None, current_district=None):
 def build_home():
     body = f'''<section class="hero"><div class="container">
 <div>
-<span class="eyebrow">● 7/24 Antakya &amp; Hatay Oto Çekici</span>
+<span class="eyebrow">● 7/24 Antakya Oto Çekici</span>
 {price_pill()}
-<h1 style="margin-top:14px">Yolda Kalmayın, <span>Bize Ulaşın.</span></h1>
-<p>Antakya ve Hatay genelinde <strong>7/24 en uygun fiyatlı, hızlı ve güvenilir</strong> oto kurtarma, araç çekme, yol yardım ve araç taşıma hizmeti. {e(C["owner"])} ve deneyimli ekibiyle tek aramada yanınızdayız.</p>
+<h1 style="margin-top:14px">Antakya Oto Çekici <span>7/24 Yanınızda.</span></h1>
+<p>Antakya ve yakın çevresinde <strong>7/24 en uygun fiyatlı, hızlı ve güvenilir</strong> oto kurtarma, araç çekme, yol yardım ve araç taşıma hizmeti. {e(C["owner"])} ve deneyimli ekibiyle tek aramada yanınızdayız.</p>
 <div class="hero-cta">{call_btn("btn btn-call btn-lg", "Hemen Ara", C["phone_display"])}{wa_btn("btn btn-wa btn-lg", "WhatsApp'tan Yaz", sub="Hızlı mesaj gönder")}</div>
 <div class="hero-cta" style="margin-top:12px">{loc_btn("btn btn-ghost")}</div>
-<div class="stats"><div><b>15 dk</b><span>Antakya ort. varış</span></div><div><b>7/24</b><span>Kesintisiz hizmet</span></div><div><b>15</b><span>Hatay ilçesi</span></div><div><b>₺</b><span>En uygun fiyat</span></div></div>
+<div class="stats"><div><b>15 dk</b><span>Antakya ort. varış</span></div><div><b>7/24</b><span>Kesintisiz hizmet</span></div><div><b>{len(D)}</b><span>Hizmet bölgesi</span></div><div><b>₺</b><span>En uygun fiyat</span></div></div>
 </div>
 <div class="hero-art"><span class="badge">Şu an açık</span><span class="badge-price">En Uygun<br>Fiyat</span><div class="card">{img(0, "kare1", eager=True)}</div></div>
 </div></section>
@@ -495,24 +465,24 @@ def build_home():
 <div class="grid g3">{service_cards(0)}</div>
 </div></section>
 <section class="section alt" id="galeri"><div class="container">
-<div class="head center"><span class="kicker">Sahadan Kareler</span><h2>Yolda kaldığınız her an yanınızdayız</h2><p>Gece, yağmur, otoyol ya da şehir içi — Hatay'ın her köşesinde 7/24 çekici ve kurtarma.</p></div>
+<div class="head center"><span class="kicker">Sahadan Kareler</span><h2>Yolda kaldığınız her an yanınızdayız</h2><p>Gece, yağmur, otoyol ya da şehir içi — Antakya'nın her köşesinde 7/24 çekici ve kurtarma.</p></div>
 {gallery(0)}
 <div class="hero-cta" style="justify-content:center;margin-top:28px">{call_btn("btn btn-call btn-lg", "Hemen Ara", C["phone_display"])}{wa_btn("btn btn-wa btn-lg", "WhatsApp'tan Yaz", sub="Hızlı mesaj gönder")}</div>
 </div></section>
 <section class="section dark"><div class="container">
-<div class="head center"><span class="kicker">Neden Biz</span><h2>Hatay'da neden {e(C["name"])}?</h2><p>Sadece bir çekici değil, yolda kaldığınızda yanınızda duran bir çözüm ortağı.</p></div>
+<div class="head center"><span class="kicker">Neden Biz</span><h2>Antakya'da neden {e(C["name"])}?</h2><p>Sadece bir çekici değil, yolda kaldığınızda yanınızda duran bir çözüm ortağı.</p></div>
 <div class="grid g3">{why_block()}</div>
 </div></section>
 <section class="section"><div class="container about">
 <div class="art">{img(0, "genis1")}<span class="tag">Sigortalı &amp; Güvenilir</span></div>
 <div><span class="kicker">Hakkımızda</span><h2>{e(C["owner"])} ile yolda güvendesiniz</h2>
-<p style="margin-top:14px">{e(C["name"])}, Antakya'da {e(C["owner"])} tarafından kurulan, bölge halkının güvendiği yerel bir oto kurtarma ve yol yardım işletmesidir. Antakya'nın sokaklarını, Defne'den İskenderun'a, Reyhanlı'dan Arsuz'a kadar Hatay'ın tüm güzergâhlarını yakından tanıyoruz.</p>
+<p style="margin-top:14px">{e(C["name"])}, Antakya'da {e(C["owner"])} tarafından kurulan, bölge halkının güvendiği yerel bir oto kurtarma ve yol yardım işletmesidir. Antakya'nın sokaklarını, Defne'den Belen'e, Reyhanlı'dan Samandağ'a kadar çevredeki tüm güzergâhları yakından tanıyoruz.</p>
 <p>Amacımız yalnızca aracınızı çekmek değil; stresli bir anınızda yanınızda olmak ve sizi güvenle yola devam ettirmek. Bu yüzden <strong>şeffaf fiyat</strong>, <strong>deneyimli sürücüler</strong> ve <strong>bakımlı ekipman</strong> bizim için vazgeçilmez.</p>
 <a class="btn btn-amber" href="hakkimizda/" style="margin-top:8px">Daha fazla bilgi</a>
 <div class="owner"><div class="av">TE</div><div><b>{e(C["owner"])}</b><span>İşletme Sahibi · {e(C["name"])}</span></div></div>
 </div></div></section>
 <section class="section alt" id="bolgeler"><div class="container">
-<div class="head center"><span class="kicker">Hizmet Bölgelerimiz</span><h2>Hatay'ın tüm ilçelerinde yanınızdayız</h2><p>İlçenizi seçin; o bölgeye özel varış süresi, güzergâhlar ve hizmet detaylarını görün.</p></div>
+<div class="head center"><span class="kicker">Hizmet Bölgelerimiz</span><h2>Antakya ve çevresinde yanınızdayız</h2><p>İlçenizi seçin; o bölgeye özel varış süresi, güzergâhlar ve hizmet detaylarını görün.</p></div>
 <div class="districts">{district_grid(0)}</div>
 </div></section>
 <section class="section" id="sss"><div class="container">
@@ -521,19 +491,19 @@ def build_home():
 <p style="text-align:center;margin-top:20px"><a class="more" href="sss/">Tüm soruları gör</a></p>
 </div></section>
 {cta(0)}'''
-    page("", f"{C['name']} | 7/24 Antakya & Hatay Oto Çekici — Uygun Fiyat", 
-         f"{C['name']} — Antakya ve Hatay'ın tüm ilçelerinde 7/24 en uygun fiyatlı oto çekici, araç kurtarma, yol yardım ve araç taşıma. Hemen arayın: {C['phone_display']}.",
+    page("", f"Antakya Oto Çekici 7/24 | {C['name']} — Uygun Fiyat", 
+         f"{C['name']} — Antakya ve çevresinde 7/24 en uygun fiyatlı oto çekici, araç kurtarma, yol yardım ve araç taşıma. Hemen arayın: {C['phone_display']}.",
          body, active="", schemas=[faq_schema(FAQ[:6])],
          keywords="uygun fiyatlı çekici, en uygun oto çekici, ucuz çekici Hatay, uygun fiyat oto kurtarma, oto çekici, oto kurtarma, Antakya çekici, Hatay çekici, Hatay oto kurtarma, yol yardım, araç taşıma, " + ", ".join(d["name"]+" çekici" for d in D))
 
 def build_services():
     body = page_hero(1, [("", "Ana Sayfa"), ("hizmetler/", "Hizmetler")], "Oto Kurtarma <span style='color:var(--amber)'>Hizmetlerimiz</span>",
-        "Antakya ve Hatay genelinde araç çekme, kaza kurtarma, yol yardım, araç taşıma ve şehirlerarası taşıma — 7 gün 24 saat.")
+        "Antakya ve çevresinde araç çekme, kaza kurtarma, yol yardım, araç taşıma ve şehirlerarası taşıma — 7 gün 24 saat.")
     body += f'''<section class="section"><div class="container"><div class="grid g3">{service_cards(1)}</div></div></section>
 <section class="section dark"><div class="container"><div class="head center"><span class="kicker">Neden Biz</span><h2>Güvenle teslim, şeffaf fiyat</h2></div><div class="grid g3">{why_block()}</div></div></section>
 {cta(1)}'''
     page("hizmetler/", f"Hizmetlerimiz | {C['name']} — Hatay Oto Çekici", 
-         "Antakya ve Hatay'da araç çekme, araç kurtarma, yol yardım, araç taşıma ve şehirlerarası oto kurtarma hizmetleri. 7/24 " + C["phone_display"],
+         "Antakya ve çevresinde araç çekme, araç kurtarma, yol yardım, araç taşıma ve şehirlerarası oto kurtarma hizmetleri. 7/24 " + C["phone_display"],
          body, active="hizmetler/", schemas=[crumbs_schema([("", "Ana Sayfa"), ("hizmetler/", "Hizmetler")])])
 
     for s in SERVICES:
@@ -545,15 +515,15 @@ def build_services():
         qas = [(f"Antakya'da {s['name'].lower()} hizmeti ne kadar sürede gelir?", "Antakya merkez içinde ortalama 15-20 dakikada, ilçelerde ise mesafeye göre 25-80 dakika içinde bölgeye ulaşıyoruz."),
                (f"{s['name']} ücreti ne kadar?", "Ücret; mesafe, araç tipi ve aracın durumuna göre değişir. Bizi aradığınızda fiyatı yola çıkmadan önce netleştiriyoruz."),
                ("Gece ya da bayramda da hizmet veriyor musunuz?", "Evet, 7 gün 24 saat hizmet veriyoruz; gece ve resmi tatillerde de aynı şekilde ulaşabilirsiniz.")]
-        body = page_hero(2, cr, f"{e(s['title'])} <span style='color:var(--amber)'>Antakya &amp; Hatay</span>", e(s["short"]))
+        body = page_hero(2, cr, f"{e(s['title'])} <span style='color:var(--amber)'>Antakya</span>", e(s["short"]))
         body += f'''<section class="section"><div class="container content">
 <div class="prose">
 <h2>{e(s["name"])} hizmeti</h2>
 <p>{e(s["intro"])}</p>
 <h3>Bu hizmet kapsamında</h3><ul>{pts}</ul>
 <h3>Nasıl çalışıyoruz?</h3><div class="grid" style="gap:12px;margin-bottom:22px">{steps}</div>
-<h2>Hatay'ın tüm ilçelerinde {e(s["name"].lower())}</h2>
-<p>{e(s["name"])} hizmetimizi Antakya merkez başta olmak üzere Hatay'ın 15 ilçesinin tamamında veriyoruz. Bulunduğunuz ilçeye özel bilgi için seçin:</p>
+<h2>Antakya ve çevresinde {e(s["name"].lower())}</h2>
+<p>{e(s["name"])} hizmetimizi Antakya merkez başta olmak üzere çevre ilçelerde de veriyoruz. Bulunduğunuz ilçeye özel bilgi için seçin:</p>
 <div class="chips">{dlinks.replace("<a ", "<span><a ").replace("</a>", "</a></span>")}</div>
 <h2>Sıkça sorulanlar</h2>
 {faq_block(qas)}
@@ -561,21 +531,21 @@ def build_services():
 {aside(2, current_service=s["slug"])}
 </div></section>
 {cta(2)}'''
-        page(path, f"{s['title']} | Uygun Fiyat, Antakya & Hatay 7/24 — {C['name']}",
-             f"Antakya ve Hatay'da 7/24 {s['name'].lower()}: {s['short']} Hemen arayın: {C['phone_display']}.",
+        page(path, f"Antakya {s['title']} | Uygun Fiyat 7/24 — {C['name']}",
+             f"Antakya ve çevresinde 7/24 {s['name'].lower()}: {s['short']} Hemen arayın: {C['phone_display']}.",
              body, active="hizmetler/", schemas=[crumbs_schema(cr), faq_schema(qas),
                {"@context": "https://schema.org", "@type": "Service", "name": s["title"], "serviceType": s["name"], "provider": {"@id": C["domain"] + "/#business"}, "areaServed": [d["name"] for d in D]}],
              keywords=f"{s['name']} Antakya, {s['name']} Hatay, " + ", ".join(f"{d['name']} {s['name'].lower()}" for d in D[:8]))
 
 def build_districts():
     cr0 = [("", "Ana Sayfa"), ("bolgeler/", "Bölgeler")]
-    body = page_hero(1, cr0, "Hatay'ın Tüm İlçelerinde <span style='color:var(--amber)'>Oto Çekici</span>",
-        "Antakya merkez başta olmak üzere Hatay'ın 15 ilçesinin tamamında 7/24 oto çekici, kurtarma ve yol yardım. İlçenizi seçin.")
+    body = page_hero(1, cr0, "Antakya ve Çevresinde <span style='color:var(--amber)'>Oto Çekici</span>",
+        "Antakya merkez başta olmak üzere yakın çevre ilçelerde 7/24 oto çekici, kurtarma ve yol yardım. İlçenizi seçin.")
     body += f'''<section class="section"><div class="container"><div class="districts">{district_grid(1)}</div>
 <p style="margin-top:22px;text-align:center">Mesafeler Antakya merkeze yaklaşık karayolu mesafesidir; varış süreleri trafik ve hava koşullarına göre değişebilir.</p></div></section>
 {cta(1)}'''
-    page("bolgeler/", f"Hizmet Bölgeleri | Hatay'ın 15 İlçesinde Oto Çekici — {C['name']}",
-         "Antakya, Defne, İskenderun, Arsuz, Belen, Dörtyol, Payas, Erzin, Kırıkhan, Kumlu, Reyhanlı, Hassa, Samandağ, Yayladağı ve Altınözü'nde 7/24 oto çekici.",
+    page("bolgeler/", f"Hizmet Bölgeleri | Antakya ve Çevresinde Oto Çekici — {C['name']}",
+         ", ".join(d["name"] for d in D[:-1]) + " ve " + D[-1]["name"] + "'nde 7/24 oto çekici.",
          body, active="bolgeler/", schemas=[crumbs_schema(cr0)])
 
     for i, d in enumerate(D):
@@ -587,7 +557,7 @@ def build_districts():
         dist_txt = "merkezimizin bulunduğu ilçe" if d["km"] == "Merkez" else f"Antakya merkeze yaklaşık {d['km'].replace('~','')} uzaklıkta"
         qas = [(f"{d['loc']} en yakın oto çekici ne kadar sürede gelir?", f"{n} için ortalama varış süremiz {d['eta']}'dır. Süre; bulunduğunuz nokta, trafik ve hava koşullarına göre değişebilir."),
                (f"{d['loc']} gece de çekici hizmeti var mı?", f"Evet. {n} ve çevresinde 7 gün 24 saat, gece ve resmi tatiller dahil hizmet veriyoruz."),
-               (f"{d['abl']} başka ile araç taşıyor musunuz?", f"Evet. Aracınızı {d['abl']} Hatay'ın diğer ilçelerine veya Türkiye'nin herhangi bir iline sigortalı olarak taşıyabiliyoruz."),
+               (f"{d['abl']} başka ile araç taşıyor musunuz?", f"Evet. Aracınızı {d['abl']} Antakya'ya, çevre ilçelere veya Türkiye'nin herhangi bir iline sigortalı olarak taşıyabiliyoruz."),
                (f"{n} oto çekici fiyatı ne kadar?", "Fiyat; mesafe, araç tipi ve hizmet türüne göre belirlenir. Bizi aradığınızda fiyatı yola çıkmadan önce telefonda netleştiriyoruz.")]
         near = [D[j] for j in range(len(D)) if j != i][:0]
         body = page_hero(2, cr, f"{e(n)} Oto Çekici <span style='color:var(--amber)'>7/24</span>",
@@ -611,7 +581,7 @@ def build_districts():
 </div>
 {aside(2, current_district=d["slug"])}
 </div></section>
-<section class="section alt"><div class="container"><div class="head center"><span class="kicker">Diğer Bölgeler</span><h2>Hatay'ın diğer ilçelerinde de yanınızdayız</h2></div><div class="districts">{district_grid(2, exclude=d["slug"])}</div></div></section>
+<section class="section alt"><div class="container"><div class="head center"><span class="kicker">Diğer Bölgeler</span><h2>Antakya ve çevresinde de yanınızdayız</h2></div><div class="districts">{district_grid(2, exclude=d["slug"])}</div></div></section>
 {cta(2, title=f"{d['loc']} yolda mı kaldınız?")}'''
         page(d["path"], f"{n} Oto Çekici 7/24 | Uygun Fiyatlı {n} Oto Kurtarma — {C['name']}",
              f"{n} oto çekici ve oto kurtarma: uygun fiyatlı, 7/24 araç çekme, kaza kurtarma, akü takviye ve araç taşıma. Ortalama varış {d['eta']}. Hemen arayın: {C['phone_display']}.",
@@ -621,11 +591,11 @@ def build_districts():
 
 def build_about():
     cr = [("", "Ana Sayfa"), ("hakkimizda/", "Hakkımızda")]
-    body = page_hero(1, cr, "Hakkımızda", f"{e(C['name'])} — Antakya merkezli, Hatay'ın tüm ilçelerine hizmet veren yerel oto kurtarma işletmesi.")
+    body = page_hero(1, cr, "Hakkımızda", f"{e(C['name'])} — Antakya merkezli, Antakya ve yakın çevresine hizmet veren yerel oto kurtarma işletmesi.")
     body += f'''<section class="section"><div class="container about">
 <div class="art">{img(1, "genis2")}<span class="tag">7/24 Hizmetteyiz</span></div>
 <div class="prose"><span class="kicker">Biz Kimiz?</span><h2>{e(C["owner"])} ile yolda güvendesiniz</h2>
-<p>{e(C["name"])}, Hatay'ın Antakya ilçesinde {e(C["owner"])} tarafından kurulmuştur. Bölgeyi yakından tanıyan ekibimizle Antakya merkezden Hatay'ın en uzak köyüne kadar yolda kalan sürücülere destek oluyoruz.</p>
+<p>{e(C["name"])}, Hatay'ın Antakya ilçesinde {e(C["owner"])} tarafından kurulmuştur. Bölgeyi yakından tanıyan ekibimizle Antakya merkezden çevre ilçelere kadar yolda kalan sürücülere destek oluyoruz.</p>
 <p>Yolda kalmanın ne kadar stresli olduğunu biliyoruz. Bu yüzden telefonu her zaman bir yetkili açar, fiyatı yola çıkmadan netleştirir ve aracınızı kendi aracımız gibi taşırız.</p>
 <h3>Değerlerimiz</h3>
 <ul><li>Hız: Antakya merkezde ortalama 15-20 dakikada varış</li><li>Şeffaflık: Önceden netleşen fiyat, sürpriz ücret yok</li><li>Güven: Sigortalı taşıma ve fotoğraflı teslim</li><li>Ulaşılabilirlik: 7 gün 24 saat, telefon ve WhatsApp</li></ul>
@@ -633,7 +603,7 @@ def build_about():
 </div></div></section>
 <section class="section dark"><div class="container"><div class="head center"><span class="kicker">Neden Biz</span><h2>Sizi neden yarı yolda bırakmayız</h2></div><div class="grid g3">{why_block()}</div></div></section>
 {cta(1)}'''
-    page("hakkimizda/", f"Hakkımızda | {C['name']} — {C['owner']}", f"{C['name']}, Antakya'da {C['owner']} tarafından kurulan, Hatay genelinde 7/24 hizmet veren oto kurtarma işletmesidir.",
+    page("hakkimizda/", f"Hakkımızda | {C['name']} — {C['owner']}", f"{C['name']}, Antakya'da {C['owner']} tarafından kurulan, Antakya ve çevresinde 7/24 hizmet veren oto kurtarma işletmesidir.",
          body, active="hakkimizda/", schemas=[crumbs_schema(cr)])
 
 def build_faq():
@@ -656,7 +626,7 @@ def build_contact():
 </div>
 <div class="map"><iframe title="{e(C["name"])} konum haritası" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q={map_q}&amp;z=15&amp;output=embed"></iframe></div>
 </div></section>
-<section class="section alt"><div class="container"><div class="head center"><span class="kicker">Hizmet Bölgeleri</span><h2>Hatay'ın her yerine geliyoruz</h2></div><div class="districts">{district_grid(1)}</div></div></section>'''
+<section class="section alt"><div class="container"><div class="head center"><span class="kicker">Hizmet Bölgeleri</span><h2>Antakya ve çevresine geliyoruz</h2></div><div class="districts">{district_grid(1)}</div></div></section>'''
     page("iletisim/", f"İletişim | {C['name']} — {C['phone_display']}", f"{C['name']} iletişim: 7/24 telefon {C['phone_display']}, WhatsApp, e-posta ve adres. {C['street']}, {C['city']}/{C['region']}.",
          body, active="iletisim/", schemas=[crumbs_schema(cr)])
 
@@ -677,6 +647,19 @@ def build_404():
         s = s.replace(f'href="{pth}', f'href="{B}{pth}')
     s = s.replace('<meta name="robots" content="index, follow, max-image-preview:large">', '<meta name="robots" content="noindex">')
     open(p, "w", encoding="utf-8").write(s)
+
+REMOVED_DISTRICTS = ["iskenderun", "arsuz", "dortyol", "payas", "erzin", "hassa"]
+
+def build_redirects():
+    target = C["base_path"] + "bolgeler/antakya-oto-cekici/"
+    for slug in REMOVED_DISTRICTS:
+        d = os.path.join(OUT, "bolgeler", f"{slug}-oto-cekici")
+        os.makedirs(d, exist_ok=True)
+        with open(os.path.join(d, "index.html"), "w", encoding="utf-8") as f:
+            f.write(f'''<!doctype html><html lang="tr"><head><meta charset="utf-8"><title>Antakya Oto Çekici</title>
+<meta name="robots" content="noindex"><link rel="canonical" href="{C["domain"]}/bolgeler/antakya-oto-cekici/">
+<meta http-equiv="refresh" content="0; url={target}"></head>
+<body><p><a href="{target}">Antakya Oto Çekici sayfasına gidin</a></p></body></html>''')
 
 def build_misc():
     urls = [""] + ["hizmetler/", "bolgeler/", "hakkimizda/", "sss/", "iletisim/"] + [f"hizmetler/{s['slug']}/" for s in SERVICES] + [d["path"] for d in D]
@@ -699,6 +682,6 @@ def build_misc():
 if __name__ == "__main__":
     if os.path.exists(OUT): shutil.rmtree(OUT)
     shutil.copytree(STATIC, OUT)
-    build_home(); build_services(); build_districts(); build_about(); build_faq(); build_contact(); build_404()
+    build_home(); build_services(); build_districts(); build_about(); build_faq(); build_contact(); build_404(); build_redirects()
     n = build_misc()
     print("OK", n, "sayfa")

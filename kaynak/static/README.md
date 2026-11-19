@@ -2,11 +2,12 @@
 
 7/24 Antakya & Hatay oto çekici sitesi. Saf HTML/CSS/JS — sunucu, veritabanı veya derleme gerekmez. GitHub Pages'te ücretsiz yayınlanır.
 
-## İçerik (27 sayfa)
+## İçerik
 
 - Ana sayfa, Hizmetler, Bölgeler, Hakkımızda, S.S.S, İletişim, 404
 - 6 hizmet sayfası: Araç Çekme, Araç Kurtarma, Yol Yardım, Araç Taşıma, Şehirlerarası Oto Kurtarma, 7/24 Oto Çekici
-- 15 ilçe sayfası: Antakya, Defne, İskenderun, Arsuz, Belen, Dörtyol, Payas, Erzin, Kırıkhan, Kumlu, Reyhanlı, Hassa, Samandağ, Yayladağı, Altınözü
+- 9 bölge sayfası (Antakya ve yakın çevresi): Antakya, Defne, Belen, Kırıkhan, Kumlu, Reyhanlı, Samandağ, Yayladağı, Altınözü
+- Hizmet verilmeyen eski ilçe adresleri (İskenderun, Arsuz, Dörtyol, Payas, Erzin, Hassa) Antakya sayfasına yönlendirilir
 - Her sayfada: sabit **Ara** ve **WhatsApp** butonları (mobilde alt bar, masaüstünde sağ altta), "Konumumu WhatsApp ile Gönder" butonu
 - SEO: her sayfaya özel başlık/açıklama, Schema.org (işletme, hizmet, SSS, breadcrumb), `sitemap.xml`, `robots.txt`
 
