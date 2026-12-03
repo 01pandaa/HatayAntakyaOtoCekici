@@ -35,6 +35,11 @@ C = CONFIG
 OUT = os.path.join(os.path.dirname(__file__), "site")
 STATIC = os.path.join(os.path.dirname(__file__), "static")
 
+ADS_TAKIP = '''<!-- Web Portal Faaliyetleri — Ads Takip -->
+<script src="https://www.webportalfaaliyetleri.com/ads-takip/tracker.js"
+        data-site-key="7f3a91c2d04e5b6a8c1d2e3f"
+        data-api="https://API-ADRESINIZ" async></script>'''
+
 def wa(msg="Merhaba, oto kurtarma hizmeti hakkında bilgi almak istiyorum."):
     return f"https://wa.me/{C['wa']}?text={quote(msg)}"
 
@@ -344,6 +349,7 @@ def page(path, title, desc, body, active="", schemas=(), keywords=""):
 <link rel="stylesheet" href="{rel(depth,"assets/css/style.css")}">
 {tracking_head()}
 {sch}
+{ADS_TAKIP}
 </head>
 <body id="top">
 {gtm_noscript()}
@@ -658,7 +664,9 @@ def build_redirects():
         with open(os.path.join(d, "index.html"), "w", encoding="utf-8") as f:
             f.write(f'''<!doctype html><html lang="tr"><head><meta charset="utf-8"><title>Antakya Oto Çekici</title>
 <meta name="robots" content="noindex"><link rel="canonical" href="{C["domain"]}/bolgeler/antakya-oto-cekici/">
-<meta http-equiv="refresh" content="0; url={target}"></head>
+<meta http-equiv="refresh" content="0; url={target}">
+{ADS_TAKIP}
+</head>
 <body><p><a href="{target}">Antakya Oto Çekici sayfasına gidin</a></p></body></html>''')
 
 def build_misc():
