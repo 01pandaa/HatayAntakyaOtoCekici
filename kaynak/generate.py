@@ -37,8 +37,8 @@ STATIC = os.path.join(os.path.dirname(__file__), "static")
 
 ADS_TAKIP = '''<!-- Web Portal Faaliyetleri — Ads Takip -->
 <script src="https://www.webportalfaaliyetleri.com/ads-takip/tracker.js"
-        data-site-key="7f3a91c2d04e5b6a8c1d2e3f"
-        data-api="https://API-ADRESINIZ" async></script>'''
+        data-site-key="5aa6f184f81c0b83e4045341"
+        data-api="https://uabeahpwhlujxzrsfgfq.supabase.co/functions/v1/ads-takip" async></script>'''
 
 def wa(msg="Merhaba, oto kurtarma hizmeti hakkında bilgi almak istiyorum."):
     return f"https://wa.me/{C['wa']}?text={quote(msg)}"
