@@ -6,8 +6,8 @@
 
 - Ana sayfa, Hizmetler, Bölgeler, Hakkımızda, S.S.S, İletişim, 404
 - 6 hizmet sayfası: Araç Çekme, Araç Kurtarma, Yol Yardım, Araç Taşıma, Şehirlerarası Oto Kurtarma, 7/24 Oto Çekici
-- 9 bölge sayfası (Antakya ve yakın çevresi): Antakya, Defne, Belen, Kırıkhan, Kumlu, Reyhanlı, Samandağ, Yayladağı, Altınözü
-- Hizmet verilmeyen eski ilçe adresleri (İskenderun, Arsuz, Dörtyol, Payas, Erzin, Hassa) Antakya sayfasına yönlendirilir
+- 7 bölge sayfası (Antakya ve yakın çevresi): Antakya, Defne, Belen, Reyhanlı, Samandağ, Yayladağı, Altınözü
+- Hizmet verilmeyen eski ilçe adresleri (İskenderun, Arsuz, Dörtyol, Payas, Erzin, Hassa, Kırıkhan, Kumlu) Antakya sayfasına yönlendirilir
 - Her sayfada: sabit **Ara** ve **WhatsApp** butonları (mobilde alt bar, masaüstünde sağ altta), "Konumumu WhatsApp ile Gönder" butonu
 - SEO: her sayfaya özel başlık/açıklama, Schema.org (işletme, hizmet, SSS, breadcrumb), `sitemap.xml`, `robots.txt`
 

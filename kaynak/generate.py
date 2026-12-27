@@ -164,22 +164,12 @@ D = [
  dict(slug="belen", name="Belen", km="~40 km", eta="25-40 dk",
   intro="Antakya'nın kuzeyindeki Belen, virajlı ve eğimli geçidiyle arıza ve kaza riskinin yüksek olduğu bir güzergâh. Belen'de çekici ve kurtarma hizmeti veriyoruz.",
   areas=["Belen merkez","Kıcı","Atik","Bakras","Müftüler","Sarımazı","Kömürçukuru"],
-  routes=["Belen geçidi (D817)","Belen–Kırıkhan yolu","Bakras yolu"],
+  routes=["Belen geçidi (D817)","Antakya–Belen yolu","Bakras yolu"],
   note="Belen yokuşunda motoru hararet yapan, freni ısınan ya da kaza yapan araçlara özellikle hızlı ulaşmaya çalışıyoruz."),
- dict(slug="kirikhan", name="Kırıkhan", km="~50 km", eta="35-50 dk",
-  intro="Amik Ovası'nın kuzeyindeki Kırıkhan'da şehir içi, sanayi ve tarım yollarında çekici hizmeti sunuyoruz.",
-  areas=["Kırıkhan merkez","Ceylanlı","Kodallı","Torun","Kurtuluş","Alaybeyli","Muratpaşa"],
-  routes=["Antakya–Kırıkhan yolu","Kırıkhan–Reyhanlı yolu","Kırıkhan–Belen yolu"],
-  note="Kırıkhan üzerinden Gaziantep'e giden yolda kalan araçlara da hizmet veriyor, şehirlerarası taşıma yapabiliyoruz."),
- dict(slug="kumlu", name="Kumlu", km="~40 km", eta="30-45 dk",
-  intro="Amik Ovası'nın ortasındaki Kumlu'da tarla ve köy yollarında kalan araçlara da ulaşan çekici hizmeti veriyoruz.",
-  areas=["Kumlu merkez","Akkerpiç","Gökçeoğlu","Hamam","Kırcaoğlu","Yaziköy"],
-  routes=["Antakya–Kumlu yolu","Kumlu–Reyhanlı yolu","Kumlu–Kırıkhan bağlantısı"],
-  note="Çamurlu köy ve tarla yollarında saplanan araçlar için kurtarma ekipmanıyla geliyoruz."),
  dict(slug="reyhanli", name="Reyhanlı", km="~45 km", eta="30-45 dk",
   intro="Cilvegözü sınır kapısına yakın Reyhanlı'da yoğun trafiğe uygun hızlı oto çekici ve yol yardım hizmeti veriyoruz.",
   areas=["Reyhanlı merkez","Cilvegözü","Kuşaklı","Varışlı","Ziyaret","Bükülmez","Döğüştepe"],
-  routes=["Antakya–Reyhanlı yolu","Reyhanlı–Cilvegözü yolu","Reyhanlı–Kumlu yolu"],
+  routes=["Antakya–Reyhanlı yolu","Reyhanlı–Cilvegözü yolu"],
   note="Sınır kapısı güzergâhında kalan binek ve hafif ticari araçlara da destek veriyoruz."),
  dict(slug="samandag", name="Samandağ", km="~28 km", eta="25-35 dk",
   intro="Akdeniz kıyısındaki Samandağ'da sahil yolu, Çevlik ve Meydan bölgesinde oto çekici hizmeti veriyoruz.",
@@ -275,8 +265,8 @@ def header(depth, active):
 
 def footer(depth):
     svc = "".join(f'<li><a href="{rel(depth,"hizmetler/"+s["slug"]+"/")}">{e(s["name"])}</a></li>' for s in SERVICES)
-    d1 = "".join(f'<li><a href="{rel(depth,d["path"])}">{e(d["name"])} Oto Çekici</a></li>' for d in D[:8])
-    d2 = "".join(f'<li><a href="{rel(depth,d["path"])}">{e(d["name"])} Oto Çekici</a></li>' for d in D[8:])
+    d1 = "".join(f'<li><a href="{rel(depth,d["path"])}">{e(d["name"])} Oto Çekici</a></li>' for d in D[:4])
+    d2 = "".join(f'<li><a href="{rel(depth,d["path"])}">{e(d["name"])} Oto Çekici</a></li>' for d in D[4:])
     return f'''<footer class="footer"><div class="container">
 <div class="cols">
 <div><a class="brand" href="{rel(depth,"")}">{LOGO}<span><b>{e(C["name"])}</b><small>7/24 Antakya Oto Çekici</small></span></a>
@@ -421,7 +411,7 @@ WHY = [
  ("Hızlı Varış", "Antakya merkez içinde ortalama 15-20 dakika, çevre ilçelerde mesafeye göre 25-55 dakika."),
  ("En Uygun Fiyat", "Antakya'nın en uygun fiyatlı çekici hizmeti. Fiyat yola çıkmadan netleşir, sürpriz ek ücret yok."),
  ("Profesyonel Ekipman", "Kayar kasalı çekici, vinç ve kurtarma donanımıyla her duruma hazırız."),
- ("Antakya ve Çevresi", "Antakya merkez ile Defne, Belen, Kırıkhan, Reyhanlı, Kumlu, Samandağ, Altınözü ve Yayladağı'nda."),
+ ("Antakya ve Çevresi", "Antakya merkez ile Defne, Belen, Reyhanlı, Samandağ, Altınözü ve Yayladağı'nda."),
  ("Sigortalı Taşıma", "Şehirlerarası taşımalarda aracınız sigorta güvencesiyle yolculuk eder."),
 ]
 def why_block():
@@ -429,7 +419,7 @@ def why_block():
 
 FAQ = [
  ("7/24 hizmet veriyor musunuz?", "Evet, haftanın 7 günü 24 saat hizmetinizdeyiz. Gece, hafta sonu ve resmi tatiller dahil her an arayabilirsiniz."),
- ("Hangi bölgelere hizmet veriyorsunuz?", "Antakya merkez başta olmak üzere yakın çevredeki Defne, Belen, Kırıkhan, Reyhanlı, Kumlu, Samandağ, Altınözü ve Yayladağı'na hizmet veriyoruz. Antakya'dan Türkiye'nin her iline şehirlerarası araç taşıma da yapıyoruz."),
+ ("Hangi bölgelere hizmet veriyorsunuz?", "Antakya merkez başta olmak üzere yakın çevredeki Defne, Belen, Reyhanlı, Samandağ, Altınözü ve Yayladağı'na hizmet veriyoruz. Antakya'dan Türkiye'nin her iline şehirlerarası araç taşıma da yapıyoruz."),
  ("Ortalama varış süreniz nedir?", "Antakya merkez içinde ortalama 15-20 dakika; çevre ilçelerde mesafe, konum ve trafik yoğunluğuna göre 25-55 dakika içinde yanınızdayız."),
  ("Fiyatlarınız uygun mu?", "Evet. Antakya'da en uygun fiyatlı çekici hizmetini sunmayı hedefliyoruz. Fiyatı yola çıkmadan telefonda söylüyoruz; gece ve hafta sonu da aynı uygun fiyat politikası geçerlidir, sürpriz ek ücret yoktur."),
  ("Fiyat nasıl belirleniyor?", "Fiyat; mesafe, araç tipi ve hizmet türüne göre belirlenir ve yola çıkmadan önce telefonda netleştirilir. Sürpriz ek ücret yoktur."),
@@ -655,7 +645,7 @@ def build_404():
     s = s.replace('<meta name="robots" content="index, follow, max-image-preview:large">', '<meta name="robots" content="noindex">')
     open(p, "w", encoding="utf-8").write(s)
 
-REMOVED_DISTRICTS = ["iskenderun", "arsuz", "dortyol", "payas", "erzin", "hassa"]
+REMOVED_DISTRICTS = ["iskenderun", "arsuz", "dortyol", "payas", "erzin", "hassa", "kirikhan", "kumlu"]
 
 def build_redirects():
     target = C["base_path"] + "bolgeler/antakya-oto-cekici/"
