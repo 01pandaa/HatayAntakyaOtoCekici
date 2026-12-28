@@ -12,12 +12,12 @@ CONFIG = {
     "phone_tel": "+905520803450",
     "wa": "905520803450",
     "email": "info@ersanotokurtarma.com",
-    "street": "Odabaşı Mah. Abdi İpekçi Cad. 66 Sok. No:3/1",
+    "street": "Cebrail Mah. Fatih Cad. No:31 İç Kapı No:17",
     "city": "Antakya",
     "region": "Hatay",
     "postal": "31030",
-    "lat": 36.246482,
-    "lng": 36.167135,
+    "lat": 36.205676,
+    "lng": 36.156062,
     "domain": "https://www.ersanotocekici.com",
     # GitHub Pages proje adresinde "/RepoAdi/", kendi alan adında "/" olmalı (404 sayfası için)
     "base_path": "/",
@@ -152,7 +152,7 @@ SERVICES = [
 # Hizmet bölgeleri: Antakya ve yakın çevresi (mesafeler Antakya merkeze yaklaşık karayolu mesafesidir)
 D = [
  dict(slug="antakya", name="Antakya", km="Merkez", eta="15-20 dk",
-  intro="Hatay'ın merkez ilçesi Antakya, ekibimizin ve çekicilerimizin bulunduğu yer. Odabaşı'ndaki merkezimizden çıkan çekicilerimiz şehir içindeki her noktaya hızla ulaşıyor.",
+  intro="Hatay'ın merkez ilçesi Antakya, ekibimizin ve çekicilerimizin bulunduğu yer. Cebrail Mahallesi'ndeki merkezimizden çıkan çekicilerimiz şehir içindeki her noktaya hızla ulaşıyor.",
   areas=["Odabaşı","Saraykent","Cumhuriyet","Akevler","Serinyol","Narlıca","Ekinci","Aksaray","Kuzeytepe","Sağlık","Haraparası","Esentepe"],
   routes=["Antakya–Belen yolu (D817)","Antakya–Reyhanlı yolu","Antakya–Samandağ yolu","Şehir içi ana caddeler ve çevre yolu"],
   note="Antakya merkezde aracınız kaldıysa ortalama 15-20 dakikada yanınızdayız. Serinyol, Narlıca ve Ekinci gibi bölgelerde de aynı hızla hizmet veriyoruz."),
